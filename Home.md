@@ -809,7 +809,7 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 <p class=MsoNormal><b><span style='font-size:18.0pt;line-height:115%;
-font-family:"Times New Roman",serif'>SapFlower 1.0 Manual<o:p></o:p></span></b></p>
+font-family:"Times New Roman",serif'>SapFlower 1.0.2 Manual<o:p></o:p></span></b></p>
 
 <p class=MsoNormal><i><span style='font-family:"Times New Roman",serif'>Jiaxin
 Wang<o:p></o:p></span></i></p>
@@ -873,15 +873,6 @@ their study period). Once, define the number of predictions, users can click
 Submit Data button, and the model will be fitted, and they will be asked to
 provide a path for predictions to be saved.<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
- id="_x0000_i1026" type="#_x0000_t75" alt="A screenshot of a computer&#10;&#10;Description automatically generated"
- style='width:186pt;height:159pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/coolw/AppData/Local/Temp/msohtmlclip1/01/clip_image005.png"
-  o:title="A screenshot of a computer&#10;&#10;Description automatically generated"/>
-</v:shape><![endif]--><![if !vml]><img width=248 height=212
-src="file:///C:/Users/coolw/AppData/Local/Temp/msohtmlclip1/01/clip_image006.png"
-alt="A screenshot of a computer&#10;&#10;Description automatically generated"
-v:shapes="_x0000_i1026"><![endif]></span><o:p></o:p></p>
 
 <p class=MsoNormal>3.1.3 Draw sapwood increment weights<o:p></o:p></p>
 
@@ -898,15 +889,6 @@ the module. Then, you can define the SartSapWoodArea and EndSapWoodArea in the
 edit fields, define the Tree/Sensor Name, draw the pattern curve on the top UI Axis,
 and click Calculate&amp;Plot button to scale and visualize the sapwood data.<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
- id="Picture_x0020_1" o:spid="_x0000_i1025" type="#_x0000_t75" alt="A screenshot of a computer&#10;&#10;Description automatically generated"
- style='width:234pt;height:150.75pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/coolw/AppData/Local/Temp/msohtmlclip1/01/clip_image007.png"
-  o:title="A screenshot of a computer&#10;&#10;Description automatically generated"/>
-</v:shape><![endif]--><![if !vml]><img width=312 height=201
-src="file:///C:/Users/coolw/AppData/Local/Temp/msohtmlclip1/01/clip_image008.png"
-alt="A screenshot of a computer&#10;&#10;Description automatically generated"
-v:shapes="Picture_x0020_1"><![endif]></span><o:p></o:p></p>
 
 <p class=MsoNormal><b>4. Water use analysis<o:p></o:p></b></p>
 
